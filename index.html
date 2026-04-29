@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Trainer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <h1>Math Training Game</h1>
+      <p class="subtitle">Solve each problem and build your score.</p>
+
+      <section class="card" aria-label="Math question">
+        <p id="question" class="question">Loading…</p>
+
+        <form id="answerForm" class="answer-form" autocomplete="off">
+          <label for="answerInput">Your answer</label>
+          <input
+            id="answerInput"
+            name="answer"
+            type="number"
+            inputmode="numeric"
+            required
+            placeholder="Enter a number"
+          />
+          <button type="submit">Submit</button>
+        </form>
+
+        <p id="feedback" class="feedback" role="status"></p>
+      </section>
+
+      <p id="score" class="score">Score: 0</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
